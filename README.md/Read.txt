@@ -1,0 +1,51 @@
+# NirogGyan – Healthcare Appointment Booking Interface
+
+This project is a simple healthcare appointment booking interface built using React and TypeScript. It allows users to view a list of available doctors, check each doctor’s availability and specialization, and book an appointment by submitting a form. The solution fulfills all core frontend requirements outlined in the assignment.
+
+## Tech Stack Used
+
+- React with functional components and hooks
+- TypeScript for static typing
+- Tailwind CSS for styling
+- React Router DOM for routing
+- React Context API for state management
+- Vite for development and build tooling
+
+## Tools and Libraries
+
+- React – UI library
+- TypeScript – static typing for JavaScript
+- Vite – development/build tool
+- Tailwind CSS – utility-first CSS framework
+- React Router – page routing/navigation
+- React Context API – shared state management
+
+## Application Features
+
+- Landing page showing list of doctors with name, specialization, image, and availability status
+- Search bar to filter doctors by name
+- Profile page for each doctor with additional information
+- Appointment booking form with patient name, email, and date/time input
+- Basic form validation and booking confirmation message
+- Responsive design compatible with desktop and mobile
+
+## Improvements with More Time
+
+- Backend API integration to store and retrieve appointment data
+- User authentication and appointment history
+- Real-time time slot management and availability
+- Advanced form validation using libraries like React Hook Form or Yup
+- Error handling and loading indicators
+- Unit tests for components and user flow
+
+## Challenges Faced and Solutions
+
+**State Sharing Across Pages**  
+Doctor data needed to be available in both the list and profile pages. This was solved using React Context API, which provided access to the doctor list and a utility to fetch doctors by ID.
+
+**Data Without Backend**  
+To simulate a backend, doctor data was placed in a `doctors.json` file inside the public folder. It was fetched using a standard fetch call and used across the app.
+
+**Form Submission and Validation**  
+Basic validation was added using local state to ensure that all form fields were filled before submission. A confirmation message was shown on successful appointment booking.
+

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc1",
+    "name": "Dr. Asha Mehta",
+    "specialization": "Cardiologist",
+    "image": "/doctor1.jpg",
+    "availability": true,
+    "bio": "Experienced heart specialist with 15+ years in treating cardiac conditions."
+  },
+  {
+    "id": "doc2",
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Dermatologist",
+    "image": "/doctor2.jpg",
+    "availability": false,
+    "bio": "Skin and hair specialist providing cosmetic and medical dermatology services."
+  },
+  {
+    "id": "doc3",
+    "name": "Dr. Sneha Shah",
+    "specialization": "Pediatrician",
+    "image": "/doctor3.jpg",
+    "availability": true,
+    "bio": "Trusted child specialist focused on holistic child health and vaccination."
+  }
+]
